@@ -1,0 +1,113 @@
+/* MAIN CONTAINER */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 100vh;
+  background: #f7f8fc;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* LEFT SIDE FORM */
+.contact-left {
+  flex: 1;
+  min-width: 320px;
+  padding: 60px 8%;
+  background: #ffffff;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+}
+
+.contact-left h2 {
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #222;
+}
+
+/* LABELS */
+.contact-left label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* INPUTS */
+.contact-left input,
+.contact-left textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+/* FOCUS EFFECT */
+.contact-left input:focus,
+.contact-left textarea:focus {
+  border-color: #ff4d4d;
+  box-shadow: 0 0 0 2px rgba(255,77,77,0.2);
+}
+
+/* TEXTAREA */
+.contact-left textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+/* BUTTON */
+.send-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #ff4d4d, #e60023);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.send-btn:hover {
+  transform: scale(1.03);
+  background: linear-gradient(135deg, #e60023, #cc0020);
+  box-shadow: 0 10px 20px rgba(255,77,77,0.3);
+}
+
+/* RIGHT SIDE */
+.contact-right {
+  flex: 1;
+  min-width: 300px;
+  padding: 60px 5%;
+  background: linear-gradient(135deg, #ff4d4d, #ff1a1a);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* OPTIONAL CONTENT INSIDE RIGHT */
+.contact-right h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.contact-right h5 {
+  font-weight: 400;
+  margin: 8px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+  }
+
+  .contact-left,
+  .contact-right {
+    padding: 40px 20px;
+  }
+}

@@ -1,0 +1,81 @@
+/* RegUsers.css - Clean, Professional & Balanced Colors */
+
+.reguser-main-wrapper {
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #334155;
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+.reguser-heading-title {
+  font-size: 1.75rem;
+  margin-bottom: 2rem;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.reguser-search {
+  padding: 0.75rem 1rem;
+  width: 350px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: white;
+  transition: border-color 0.2s;
+}
+
+.reguser-search:focus {
+  border-color: #3b82f6;
+  outline: none;
+}
+
+.reguser-table-main {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden; /* Rounded corners for the table */
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.reguser-th {
+  text-align: left;
+  padding: 16px;
+  background-color: #334155; /* Dark Slate Blue */
+  color: #f1f5f9;
+  font-weight: 500;
+}
+
+.reguser-td {
+  padding: 16px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.reguser-role-chip {
+  background-color: #e0f2fe; /* Light Sky Blue background */
+  color: #0369a1; /* Deep Sky Blue text */
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Actions */
+.reguser-edit-btn {
+  color: #059669; /* Emerald Green */
+  text-decoration: none;
+  font-weight: 500;
+  margin-right: 15px;
+}
+
+.reguser-delete-btn {
+  background: none;
+  border: none;
+  color: #e11d48; /* Crimson Red */
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0;
+}
+
+.reguser-edit-btn:hover { text-decoration: underline; }
+.reguser-delete-btn:hover { text-decoration: underline; }

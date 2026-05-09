@@ -1,0 +1,15 @@
+.fm-page-wrapper { padding: 20px; }
+.fm-toolbar { display: flex; gap: 15px; margin-bottom: 20px; }
+.fm-filter-select, .fm-search-input { padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+
+/* Table Styles */
+.fm-table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.fm-table th, .fm-table td { padding: 12px 15px; text-align: left; border-bottom: 1px solid #eee; }
+.fm-table th { background-color: #f4f4f4; color: #333; }
+.fm-table-img { width: 45px; height: 45px; object-fit: cover; border-radius: 4px; }
+.fm-table-actions { display: flex; gap: 8px; }
+
+/* Buttons */
+.fm-link-btn { padding: 6px 12px; background: #007bff; color: white; text-decoration: none; border-radius: 4px; font-size: 14px; }
+.reject-btn { padding: 6px 12px; background: #dc3545; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 14px; }
+.fm-empty-state { text-align: center; padding: 20px; color: #666; }

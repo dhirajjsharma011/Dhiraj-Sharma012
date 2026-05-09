@@ -1,0 +1,158 @@
+/* MAIN WRAPPER */
+.category-results-page {
+  padding: 40px 6%;
+  background: #f6f7fb;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* HERO */
+.category-results-hero {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.category-back-link {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #ff4d4f;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.category-kicker {
+  color: #ff4d4f;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.category-results-hero h1 {
+  font-size: 30px;
+  margin: 10px 0;
+  color: #222;
+}
+
+.category-results-hero p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* GRID */
+.category-food-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+/* CARD */
+.category-food-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+  transition: 0.3s;
+}
+
+.category-food-card:hover {
+  transform: translateY(-6px);
+}
+
+/* IMAGE */
+.category-food-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* BODY */
+.category-food-body {
+  padding: 15px;
+}
+
+/* TOP */
+.category-food-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category-food-top h3 {
+  font-size: 16px;
+}
+
+.category-food-top span {
+  color: #ff4d4f;
+  font-weight: bold;
+}
+
+/* DESCRIPTION */
+.category-food-body p {
+  font-size: 13px;
+  color: #666;
+  margin: 8px 0;
+}
+
+/* BADGES */
+.food-badge-row {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.food-badge {
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.food-badge.offer {
+  background: #fff1f0;
+  color: #ff4d4f;
+}
+
+.food-badge.trending {
+  background: #e6f7ff;
+  color: #1890ff;
+}
+
+.food-badge.new {
+  background: #e6ffed;
+  color: #2ecc71;
+}
+
+/* BUTTON */
+.food-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #ff4d4f;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.2s;
+}
+
+.food-btn:hover {
+  background: #e63c3f;
+}
+
+/* EMPTY STATE */
+.category-empty-state {
+  text-align: center;
+  color: #999;
+  padding: 30px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .category-results-page {
+    padding: 20px;
+  }
+
+  .category-results-hero h1 {
+    font-size: 22px;
+  }
+}

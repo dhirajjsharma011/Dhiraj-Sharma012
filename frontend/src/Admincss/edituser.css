@@ -1,0 +1,100 @@
+.form-container {
+  max-width: 480px;
+  margin: 60px auto;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Header */
+.form-heading-block {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-kicker {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #888;
+}
+
+.form-heading-block h2 {
+  font-size: 26px;
+  margin: 8px 0;
+  color: #222;
+}
+
+.form-helper {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Card */
+.form-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Inputs + Select */
+.form-card input,
+.form-card select {
+  padding: 12px 14px;
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+  font-size: 14px;
+  background: #fafafa;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.form-card input:focus,
+.form-card select:focus {
+  border-color: #ff6b35;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.15);
+}
+
+/* Button */
+.form-card button {
+  padding: 12px;
+  background: linear-gradient(135deg, #ff6b35, #ff3d00);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.form-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 61, 0, 0.3);
+}
+
+/* Message */
+.form-message {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: green;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .form-container {
+    margin: 30px 15px;
+  }
+
+  .form-card {
+    padding: 18px;
+  }
+
+  .form-heading-block h2 {
+    font-size: 22px;
+  }
+}

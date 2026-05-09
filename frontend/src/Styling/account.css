@@ -1,0 +1,94 @@
+/* General Page Layout */
+.u-dash-viewport {
+  background-color: #f4f7f6;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.u-dash-layout {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 30px;
+}
+
+/* Sidebar Styling */
+.u-dash-panel {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  height: fit-content;
+}
+
+.u-dash-avatar-circle {
+  width: 70px;
+  height: 70px;
+  background: #ff5252;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.u-dash-user-name { font-size: 1.2rem; color: #333; margin: 0; }
+.u-dash-user-email { font-size: 0.9rem; color: #777; margin-bottom: 20px; }
+
+.u-dash-logout-trigger {
+  background: #ffecec;
+  color: #ff5252;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.u-dash-menu { margin-top: 30px; }
+.u-dash-menu-link { padding: 10px 0; font-weight: 600; color: #333; }
+.u-dash-menu-link--active { color: #ff5252; border-left: 3px solid #ff5252; padding-left: 10px; }
+
+/* Main Order Content */
+.u-dash-main { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+.u-dash-title { color: #333; margin-bottom: 25px; border-bottom: 2px solid #f4f7f6; padding-bottom: 10px; }
+
+/* Order Cards */
+.u-order-item-card {
+  border: 1px solid #eee;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.u-order-item-card:hover { border-color: #ff5252; }
+.u-order-serial-no { color: #222; margin: 5px 0; }
+.u-order-date-highlight { font-weight: 700; color: #555; }
+
+/* Status Button Colors */
+.u-btn-status-info {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.u-btn-status-pending { background: #fff3cd; color: #856404; }
+.u-btn-status-confirmed { background: #d4edda; color: #155724; }
+.u-btn-status-rejected { background: #f8d7da; color: #721c24; }
+
+/* Summary */
+.u-order-summary { font-size: 0.95rem; line-height: 1.6; color: #444; margin-top: 10px; }
+.u-order-empty { text-align: center; color: #888; padding: 40px; }
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .u-dash-layout { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,46 @@
+/* MAIN LAYOUT WRAPPER */
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6f9;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* SIDEBAR SPACE HANDLED BY CONTENT */
+.admin-content-shell {
+  flex: 1;
+  margin-left: 250px; /* sidebar width */
+  padding: 25px;
+  background: #f4f6f9;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+/* OPTIONAL: TOP SPACING CLEAN LOOK */
+.admin-content-shell > * {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* SIMPLE FADE IN */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE (MOBILE) */
+@media (max-width: 768px) {
+  .admin-content-shell {
+    margin-left: 0;
+    padding: 15px;
+  }
+
+  .admin-layout {
+    flex-direction: column;
+  }
+}

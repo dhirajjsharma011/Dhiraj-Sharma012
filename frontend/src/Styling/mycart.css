@@ -1,0 +1,129 @@
+/* mycart.css */
+
+.cart-page-shell {
+  padding: 40px 10%;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.cart-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+/* Cards Design */
+.cart-list-card, .cart-summary-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.cart-head-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 15px;
+}
+
+.cart-back-link { 
+  color: #ef4444; 
+  text-decoration: none; 
+  font-weight: 600; 
+  font-size: 0.9rem;
+}
+
+/* Cart Item Styling */
+.cart-item-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.cart-item-image {
+  width: 90px;
+  height: 90px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.cart-item-body h3 { margin: 0 0 5px 0; font-size: 1.1rem; color: #1e293b; }
+
+.single-food-qty {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.single-food-qty button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cart-remove-btn {
+  background: none;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  font-size: 0.85rem;
+  margin-left: auto;
+}
+.cart-remove-btn:hover { color: #ef4444; }
+
+/* Checkout Summary */
+.cart-address-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.cart-address-grid input {
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  outline-color: #ef4444;
+}
+
+.cart-total-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0;
+  font-size: 1.2rem;
+  color: #334155;
+}
+
+.cart-order-btn {
+  width: 100%;
+  padding: 16px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.cart-order-btn:hover { background: #dc2626; }
+.cart-order-btn:disabled { background: #cbd5e1; cursor: not-allowed; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .cart-layout { grid-template-columns: 1fr; }
+  .cart-page-shell { padding: 20px; }
+}

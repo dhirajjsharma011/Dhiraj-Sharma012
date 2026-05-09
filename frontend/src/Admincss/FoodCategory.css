@@ -1,0 +1,101 @@
+/* FoodCategory.css - Dark, Bold & Modern */
+
+.foodcat-main-wrapper {
+  padding: 2.5rem;
+  background-color: #0f172a; /* Dark Navy Background */
+  min-height: 100vh;
+  color: #f1f5f9;
+  font-family: 'Inter', sans-serif;
+}
+
+.foodcat-heading {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #ffffff;
+}
+
+.foodcat-card {
+  background: #1e293b;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border-left: 5px solid #8b5cf6; /* Vibrant Purple Accent */
+  margin-bottom: 2rem;
+}
+
+.foodcat-subtitle { margin-top: 0; color: #e2e8f0; }
+.foodcat-helper-text { color: #94a3b8; font-size: 0.9rem; }
+
+/* Search Bar */
+.foodcat-search {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: white;
+  margin-bottom: 2rem;
+}
+
+/* Table Design */
+.foodcat-list-container {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+
+.foodcat-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.foodcat-table th {
+  text-align: left;
+  padding: 1rem;
+  color: #94a3b8;
+  border-bottom: 1px solid #334155;
+}
+
+.foodcat-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #334155;
+}
+
+.cat-name { font-weight: 600; color: #f8fafc; }
+
+/* Status Badge */
+.status-badge {
+  background: rgba(34, 197, 94, 0.2);
+  color: #4ade80;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border: 1px solid #22c55e;
+}
+
+/* Actions Buttons */
+.foodcat-actions-cell { text-align: center; }
+
+.foodcat-action-btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  border: none;
+  cursor: pointer;
+  margin: 0 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.foodcat-link-btn {
+  background: #3b82f6; /* Blue */
+  color: white;
+}
+
+.foodcat-action-btn.delete {
+  background: #ef4444; /* Red */
+  color: white;
+}
+
+.foodcat-action-btn:hover { opacity: 0.8; transform: translateY(-2px); }
